@@ -1,0 +1,5 @@
+{
+  "name": "AI Music API Explorer",
+  "description": "음악 생성 및 오디오 관련 AI API(Suno, 구글, OpenAI 등)의 할당량, 비용, 크레딧 정보를 제공하는 대시보드입니다.",
+  "requestFramePermissions": []
+}
